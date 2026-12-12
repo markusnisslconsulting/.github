@@ -1,33 +1,21 @@
 # Markus Nissl Consulting GmbH
 
-Wien · Knowledge Architecture, Enterprise-KI und KI-Agenten in Produktion
+Vienna, Austria · Vendor-independent AI & Knowledge Engineering
 
-Wir beraten Entwicklungs- und Architekturteams in Wien und Österreich. Der Code in dieser Organisation gehört zu den Artikeln auf markusnissl.com.
+We help companies and software engineering teams across Vienna and Austria put AI agents into reliable, maintainable production use.
 
-## Angebot
+## Focus Areas
 
-- [Knowledge-Graph-Beratung in Wien](https://www.markusnissl.com/de/knowledge-graph-beratung-wien)
-- [Enterprise-KI-Architektur](https://www.markusnissl.com/de/enterprise-ki-architektur)
-- [KI-Agenten zuverlässig in Produktion](https://www.markusnissl.com/de/ki-agenten-zuverlaessig-in-produktion)
-- [Agentic-Engineering-Workshop für Entwicklungsteams](https://www.markusnissl.com/de/agentic-engineering-workshop-wien)
+- **AI Coding Agents & Agentic Engineering:** Hands-on workshops and guidance for engineering teams so AI-generated code stays maintainable, secure, and verifiable.
+- **Custom AI Agents in Operations:** Configuration and secure integration of AI assistants and agents into everyday business workflows.
+- **AI & Knowledge Architecture:** Clean data and knowledge structures (Knowledge Graphs) that move AI systems reliably from prototype to production.
 
-## Repositories
+## Public Repositories
 
-- [labs](https://github.com/markusnisslconsulting/labs): lauffähige Begleitprojekte zu den Artikeln (Agent-Streams, Undo-Zustandsautomat, WebMCP-Tools, Chrome On-Device-AI). Demos: https://labs.markusnissl.com
+- [labs](https://github.com/markusnisslconsulting/labs) — Running companion projects to articles on [markusnissl.com/blog](https://www.markusnissl.com/blog) (agent streams, undo state machine, WebMCP tools, Chrome on-device AI). Live demos: [labs.markusnissl.com](https://labs.markusnissl.com)
 
-## Lesen, hören, lernen
+## Links & Contact
 
-- [Blog](https://www.markusnissl.com/blog) (Englisch)
-- [Vorträge](https://www.markusnissl.com/de/talks)
-- [Buch: Agentic Engineering](https://leanpub.com/agenticengineering) (Leanpub, Englisch)
-- [Kostenloser Kurs: Code You Can Keep](https://www.markusnissl.com/de/kostenloser-ki-kurs-fuer-entwickler)
+[markusnissl.com](https://www.markusnissl.com) · [Blog](https://www.markusnissl.com/blog) · [Book a 15-min call](https://meet.brevo.com/markus-nissl) · contact@markusnissl.com · [Imprint](https://www.markusnissl.com/impressum)
 
-## Kontakt
-
-contact@markusnissl.com · [15-Minuten-Gespräch buchen](https://meet.brevo.com/markus-nissl) · [Impressum](https://www.markusnissl.com/impressum)
-
-Markus Nissl Consulting GmbH · FN 596485i · Handelsgericht Wien
-
----
-
-Markus Nissl Consulting GmbH · Vienna · Knowledge architecture, enterprise AI and reliable AI agents. Code here accompanies the articles at [markusnissl.com/blog](https://www.markusnissl.com/blog).
+Markus Nissl Consulting GmbH · FN 596485i · Commercial Court Vienna
