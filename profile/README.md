@@ -2,13 +2,15 @@
 
 Vienna, Austria · Vendor-independent AI & Knowledge Engineering
 
-We help companies and software engineering teams across Vienna and Austria put AI agents into reliable, maintainable production use.
+We help companies and software teams put AI agents into reliable, maintainable production use. Based in Vienna, on site or remote.
 
 ## Focus Areas
 
-- **AI Coding Agents & Agentic Engineering:** Hands-on workshops and guidance for engineering teams so AI-generated code stays maintainable, secure, and verifiable.
-- **Custom AI Agents in Operations:** Configuration and secure integration of AI assistants and agents into everyday business workflows.
-- **AI & Knowledge Architecture:** Clean data and knowledge structures (Knowledge Graphs) that move AI systems reliably from prototype to production.
+- **AI agents in production:** Review what an agent may do alone, what to test, and when a person must approve.
+- **Enterprise AI and RAG architecture:** Connect AI to your systems, and decide when to use retrieval, knowledge graphs or fixed rules.
+- **Knowledge graphs:** Domain models, reasoning and changes over time.
+- **Workshops on AI coding agents:** Teams practise reviewing and testing AI-generated code.
+- **Independent second opinion:** A written review of AI proposals, architecture and prototypes.
 
 ## Public Repositories
 
