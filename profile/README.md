@@ -16,6 +16,6 @@ We help companies and software engineering teams across Vienna and Austria put A
 
 ## Links & Contact
 
-[markusnissl.com](https://www.markusnissl.com) · [Blog](https://www.markusnissl.com/blog) · [Book a 15-min call](https://meet.brevo.com/markus-nissl) · contact@markusnissl.com · [Imprint](https://www.markusnissl.com/impressum)
+[markusnissl.com](https://www.markusnissl.com) · [Services](https://www.markusnissl.com/ai-consulting-vienna) · [Blog](https://www.markusnissl.com/blog) · [Talks & Workshops](https://www.markusnissl.com/talks) · [Book a 20-minute intro call](https://www.markusnissl.com/book) · contact@markusnissl.com · [Legal notice](https://www.markusnissl.com/legal-notice)
 
 Markus Nissl Consulting GmbH · FN 596485i · Commercial Court Vienna
